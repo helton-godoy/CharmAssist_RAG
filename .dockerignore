@@ -1,0 +1,39 @@
+# Git
+.git
+.gitignore
+
+# Documentação
+README.md
+docs/
+*.md
+
+# Scripts
+scripts/
+
+# Ambiente local
+.env
+.env.local
+
+# Logs
+*.log
+firebase-debug.log
+
+# IDEs
+.vscode/
+.idea/
+
+# OS arquivos
+.DS_Store
+Thumbs.db
+
+# Binários
+bin/
+*.exe
+
+# Dependências
+vendor/
+node_modules/
+
+# Coverage
+coverage.txt
+*.cover

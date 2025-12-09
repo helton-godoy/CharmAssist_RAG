@@ -1,0 +1,33 @@
+# Configuração Rápida do CharmAssist_RAG
+# Este arquivo contém as configurações básicas para começar rapidamente
+
+# Configurações do Qdrant (Banco de Vetores)
+qdrant:
+  host: "localhost"
+  port: 6333
+  collection: "charm_docs"
+  vector_size: 384
+
+# Configurações do Sistema de Busca
+search:
+  top_k: 10
+  threshold: 0.8
+  model: "all-MiniLM-L6-v2"
+
+# Configurações de Telemetria
+telemetry:
+  enabled: true
+  endpoint: "http://localhost:8080"
+  level: "info"
+
+# Configurações do AST Processor
+ast:
+  max_depth: 10
+  include_tests: false
+
+# Configurações Gerais
+app:
+  name: "CharmAssist_RAG"
+  version: "1.0.0"
+  log_level: "info"
+  workers: 4
